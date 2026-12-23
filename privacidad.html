@@ -20,7 +20,7 @@
 <link rel="alternate" hreflang="x-default" href="https://byalvaroo.github.io/privacidad.html">
 <link rel="canonical" href="https://byalvaroo.github.io/privacidad.html">
 <meta name="theme-color" content="#ffffff">
-<meta name="generator" content="BySites my00iwnv">
+<meta name="generator" content="BySites my02cu9f">
 <meta name="google-adsense-account" content="ca-pub-7657365285560494">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7657365285560494" crossorigin="anonymous"></script>
 <link rel="icon" href="icono.svg" type="image/svg+xml">
@@ -213,6 +213,44 @@ body{margin:0}
 .pg .s-carta .it{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 20px;padding-block:15px;border-top:1px solid var(--line);align-items:baseline}
 .pg .s-carta h3+.pr{font-weight:600;font-variant-numeric:tabular-nums}
 .pg .s-carta .it p{grid-column:1;color:var(--mut)}
+/* formulario y reseñas */
+.pg .s-formulario .w{display:grid;gap:clamp(20px,3cqw,36px) clamp(28px,6cqw,96px)}
+.pg .s-formulario.v-lado .w{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}
+.pg .s-formulario .t2{margin-bottom:14px}
+.pg .fo{display:grid;gap:20px;max-width:720px}
+.pg .fo i{font-style:normal;color:var(--mut);font-weight:400}
+.pg .fo .trampa{position:absolute;left:-9999px;opacity:0}
+.pg .chips{display:flex;flex-wrap:wrap;gap:8px}
+.pg .chip{position:relative;display:inline-flex;cursor:pointer}
+.pg .chip>span{padding:9px 18px;border:1.5px solid var(--line);border-radius:var(--rb);line-height:1.4}
+.pg .chip input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.pg .chip input:checked+span,.pg .chip.on>span{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.pg .chip input:focus-visible+span{outline:3px solid var(--acc);outline-offset:2px}
+.pg .es{border:0;margin:0;padding:0}
+.pg .es legend{padding:0;font-weight:600}
+.pg .es div{display:inline-flex;flex-direction:row-reverse}
+.pg .es input{position:absolute;opacity:0;width:1px;height:1px}
+.pg .es label{font-size:34px;line-height:44px;width:40px;color:var(--line);cursor:pointer}
+.pg .es input:checked~label,.pg .es label:hover,.pg .es label:hover~label{color:var(--acc)}
+.pg .es input:focus-visible+label{outline:3px solid var(--acc)}
+.pg .dosc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:20px}
+.pg .dosc{align-items:end}
+.pg .ca{display:grid;gap:7px;font-weight:600}
+.pg .ca .ci.ci{width:100%;min-height:50px;padding:12px 14px;border:1.5px solid var(--line);border-radius:min(var(--r),12px);background:var(--bg);color:var(--ink);font:400 17px/1.45 var(--fb);resize:vertical}
+.pg .ca .ci.ci:focus{outline:none;border-color:var(--acc);box-shadow:0 0 0 1px var(--acc)}
+.pg .ok{display:flex;gap:11px;align-items:flex-start;font-size:16px;cursor:pointer}
+.pg .ok input{flex:none;width:21px;height:21px;margin:2px 0 0;accent-color:var(--acc)}
+.pg button.b{font-family:var(--fb);font-size:17px;cursor:pointer}
+.pg .fm:empty{display:none}
+.pg .hecho>:not(.gra){display:none}
+.pg p.gra{font-size:22px;outline:none}
+.pg .est{display:flex;font-size:23px;line-height:1.2;color:var(--line)}
+.pg .est .si{color:var(--acc)}
+.pg .s-resenas .it{display:grid;gap:12px;align-content:start}
+.pg .s-resenas.v-caja .gr{gap:16px}
+.pg .s-resenas.v-caja .it{background:var(--soft);border-radius:var(--r);padding:clamp(20px,2.4cqw,32px)}
+.pg .s-resenas.v-linea .it{border-top:1.5px solid var(--ink);padding-top:16px}
+.pg .s-resenas figcaption{margin:0}
 /* incrustado, enlaces, acción, separador, pie */
 .pg .em{aspect-ratio:16/9;background:var(--soft);border-radius:var(--r);overflow:hidden;position:relative}
 .pg .em.alto{aspect-ratio:auto;height:480px}
@@ -248,6 +286,7 @@ body{margin:0}
 .pg .s-nav nav.pleg{display:none}
 .pg .s-nav details{display:block}
 .pg .s-portada.v-partida .w,.pg .s-mixto .w,.pg .s-texto.v-lado .w,.pg .s-datos.v-lado .w,.pg .s-preguntas.v-lado .w,.pg .s-carta.v-dos .cs{grid-template-columns:minmax(0,1fr)}
+.pg .s-formulario.v-lado .w{grid-template-columns:minmax(0,1fr)}
 .pg .s-mixto.v-izq .im{order:0}
 .pg .gr,.pg .s-pasos.v-num .ps{grid-template-columns:repeat(var(--colm,1),minmax(0,1fr))}
 .pg .s-galeria.v-mosaico .gr{columns:2}
